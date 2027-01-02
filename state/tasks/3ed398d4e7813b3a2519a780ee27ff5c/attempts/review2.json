@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:59:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Letter to the Remnant and Tape Ministry Staff, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“This family was real to us and has reached many of the places we have in our pilgrimage.”\",\"suggested_fix\":\"“Hierdie gesin het vir ons eg gevoel en het baie van dieselfde dinge beleef as ons op ons pelgrimstog.”\",\"translation_quote\":\"“Hierdie gesin het vir ons eg gevoel en het baie van die plekke bereik waar ons op ons pelgrimstog gekom het.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 532,
+    "content_evidence_truncated": false,
+    "content_sha256": "d4ffb6220295bedfaf4b6f749783276a45d7c859caddb474da1e3ca677215189",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 656,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6121,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5018,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6777
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

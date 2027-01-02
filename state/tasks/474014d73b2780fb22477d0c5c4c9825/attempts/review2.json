@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:59:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stanza 5, final two lines\",\"severity\":\"major\",\"source_quote\":\"Since I cannot remove it, / I shall try to improve it.\",\"suggested_fix\":\"Kwa kuwa siwezi kuiondoa chembe hiyo, / Nitajaribu kuiboresha.\",\"translation_quote\":\"Kwa kuwa siwezi kuliondoa, / Nitajaribu kuliboresha.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 359,
+    "content_evidence_truncated": false,
+    "content_sha256": "f2b42a67c3cd0be0d66a54cf24d095cf45d74f644ce890d2ca6d1ba993f39f05",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 855,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3219
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

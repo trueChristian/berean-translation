@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "01126002-5f45-47f6-b993-8dd1acf2a994",
+    "response_id": "chatcmpl-F1zTi9RdiYkZ2YUGJUs4TyOK7FXmP",
+    "usage": {
+      "completion_tokens": 469,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 400,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2400,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1297,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2869
+    }
+  },
+  "received_at": "2027-01-02T19:59:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "The Christian’s Bill of Rights",
+        "suggested_fix": "Die Grundrechte der Christen",
+        "translation_quote": "Die Rechte der Christen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

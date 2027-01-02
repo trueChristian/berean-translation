@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a26c696cb1b64ad8909188c1d15ddbdc",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:22+00:00",
   "events": [
@@ -68,32 +67,46 @@
         },
         "total_tokens": 16581
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1189,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 962,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10912,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9809,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12101
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, childhood paragraph",
-      "severity": "major",
+      "location": "HTML, paragraph beginning “Comincerò dunque dalla mia infanzia”",
+      "severity": "minor",
       "source_quote": "“we were not plain people”",
-      "suggested_fix": "Replace “non eravamo gente semplice” with a rendering that conveys the religious/cultural sense of “plain people,” for example “non appartenevamo a una comunità di mennoniti ‘plain’” (or another accurate description appropriate to the context).",
-      "translation_quote": "“non eravamo gente semplice”"
-    },
-    {
-      "location": "HTML, paragraph beginning “Un paio di mesi dopo la nascita di Joshua”",
-      "severity": "major",
-      "source_quote": "“the Lord was urging me to be anointed with oil and prayed for by the ministry”",
-      "suggested_fix": "Remove the unsupported reference to the laying on of hands; for example: “sapevo che il Signore mi spingeva a ricevere l’unzione con olio e le preghiere dei responsabili della chiesa”.",
-      "translation_quote": "“il Signore mi spingeva a ricevere l’unzione con olio e a farmi imporre le mani in preghiera dal ministero”"
+      "suggested_fix": "Replace «non appartenevamo a una comunità mennonita «plain»» with a clear Italian rendering of the source’s description, such as «non eravamo mennoniti di tradizione semplice»; avoid leaving “plain” untranslated.",
+      "translation_quote": "“non appartenevamo a una comunità mennonita «plain»”"
     },
     {
       "location": "HTML, paragraph beginning “Il 29 settembre”",
       "severity": "minor",
-      "source_quote": "“On September 29th, 2004”",
-      "suggested_fix": "Translate the ordinal marker into Italian, for example: “Il 29 settembre 2004”.",
-      "translation_quote": "“Il 29 settembre<sup>th</sup> 2004”"
+      "source_quote": "“His name Joshua means ‘Jehovah saves.’”",
+      "suggested_fix": "Use «Geova salva» (or another conventional Italian rendering of the divine name) for the stated meaning of Joshua’s name.",
+      "translation_quote": "“Il nome Joshua significa «Il Signore salva».”"
     }
   ],
+  "finished_at": "2027-01-02T19:59:25+00:00",
   "id": "32814e2bd50aa9af95770e88d96ce5e3",
   "issue_id": "334634f2-e3de-4f67-a9b9-57217f161635",
   "language": "ita",
@@ -182,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +215,7 @@
     "total_reserved_usd": 0.091634,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ae77d6f4808ebfb767865937c57472a22995ef6fb200b485eb874e698fb3dcf1",
   "translation_model_actual": "gpt-6-luna"

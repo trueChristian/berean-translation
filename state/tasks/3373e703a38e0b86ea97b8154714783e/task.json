@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a26c696cb1b64ad8909188c1d15ddbdc",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 12845
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1006,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 731,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8897,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7794,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9903
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Genesis 50:15–21 quotation",
+      "location": "Section “Reacties vermijden,” paragraph beginning “In zekere zin”",
       "severity": "major",
-      "source_quote": "“to save much people alive”",
-      "suggested_fix": "Vervang ‘een groot volk in leven te houden’ door ‘veel mensen in leven te houden’ om de betekenis van de gedrukte tekst te behouden.",
-      "translation_quote": "‘om te doen wat op deze dag gebeurt: een groot volk in leven te houden.’"
+      "source_quote": "“The only way to avoid reaction is to be rid of all self.”",
+      "suggested_fix": "Vervang “alle eigenbelang kwijt te raken” door “het eigen ik volledig los te laten” (of een vergelijkbare formulering die ‘self’ niet beperkt tot eigenbelang).",
+      "translation_quote": "“De enige manier om reacties te vermijden is alle eigenbelang kwijt te raken.”"
+    },
+    {
+      "location": "Paragraph beginning “We reageren omdat we de gevolgen zien”; and section “De gevolgen van reactiegedrag,” paragraph beginning “Het vierde gevolg”",
+      "severity": "major",
+      "source_quote": "“add a little bit of self-righteousness”; “an increasing self-righteousness”",
+      "suggested_fix": "Vertaal beide voorkomens van “self-righteousness” als “eigengerechtigheid” of “zelfrechtvaardigheid”, bijvoorbeeld: “een beetje eigengerechtigheid” en “toenemende eigengerechtigheid”.",
+      "translation_quote": "“een beetje zelfingenomenheid”; “een toenemende zelfingenomenheid”"
     }
   ],
+  "finished_at": "2027-01-02T19:59:25+00:00",
   "id": "3373e703a38e0b86ea97b8154714783e",
   "issue_id": "41c5b6cc-f63c-5044-a15f-dd5847aa3f25",
   "language": "nld",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.090235,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8a406518a6379b21ece5b647ff4de0c4d06f27d99e16accc338a50ee84ebdf19",
   "translation_model_actual": "gpt-6-luna"

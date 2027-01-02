@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:59:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Bullet heading: steady and composed\",\"severity\":\"minor\",\"source_quote\":\"“You must be steady and composed, and not giddy and unsettled.”\",\"suggested_fix\":\"Ganti “pusing” dengan “gegabah” atau “tidak tenang” agar makna “giddy” sebagai sikap ringan dan tidak mantap tersampaikan.\",\"translation_quote\":\"“Anda harus teguh dan tenang, bukan pusing dan mudah berubah.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 465,
+    "content_evidence_truncated": false,
+    "content_sha256": "db37ca65f8ec4da76689d1a124098a0c037fd7242ea199d8fa6664c42b635f71",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1310,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1171,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 22508,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 21405,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 23818
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

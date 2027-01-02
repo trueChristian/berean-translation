@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:59:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Aya ya kwanza\",\"severity\":\"major\",\"source_quote\":\"“Corporate State of Michigan and the United States.”\",\"suggested_fix\":\"Badili “Shirikisho la Jimbo la Michigan na Marekani” kuwa maneno yanayohifadhi maana ya serikali inayoendeshwa kama shirika, kwa mfano: “Jimbo la Michigan na Marekani kama mashirika.”\",\"translation_quote\":\"“Shirikisho la Jimbo la Michigan na Marekani.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 470,
+    "content_evidence_truncated": false,
+    "content_sha256": "353e1028db708a07a7df11870e64e6055cd6325f565dfcd482e04a79056cbf21",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 995,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 864,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9466,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8363,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10461
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

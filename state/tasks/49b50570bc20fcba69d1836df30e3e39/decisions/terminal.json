@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ο Θεός μάς έχει προμηθεύσει…”",
+      "severity": "major",
+      "source_quote": "“Not only can we be conquerors, but our faith in God can cause us to face the battle singing”",
+      "suggested_fix": "«Όχι μόνο μπορούμε να είμαστε νικητές, αλλά η πίστη μας στον Θεό μπορεί να μας κάνει να αντιμετωπίζουμε τη μάχη τραγουδώντας»",
+      "translation_quote": "“Δεν μπορούμε μόνο να είμαστε νικητές, αλλά η πίστη μας στον Θεό μπορεί να μας κάνει να αντιμετωπίζουμε τη μάχη τραγουδώντας”"
+    },
+    {
+      "location": "Paragraph beginning “Πιστεύουμε πραγματικά…”",
+      "severity": "major",
+      "source_quote": "“For the wages of sin is death …” (Ro. 8:23)",
+      "suggested_fix": "Διατηρήστε την παραπομπή όπως είναι τυπωμένη στην πηγή: (Ρωμ. 8:23).",
+      "translation_quote": "“Επειδή ο μισθός της αμαρτίας είναι θάνατος …” (Ρωμ. 6:23)"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

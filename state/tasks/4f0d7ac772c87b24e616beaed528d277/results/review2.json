@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "378a1345-53a2-4a92-94b7-15fd4673859a",
+    "response_id": "chatcmpl-F1zThyxxww9qOsVBjCcThO4k3HsUz",
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 476,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5788,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4685,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6367
+    }
+  },
+  "received_at": "2027-01-02T19:59:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Carta a Remnant y al personal del ministerio de grabaciones, párrafo sobre las preguntas acerca de la cubierta",
+        "severity": "minor",
+        "source_quote": "I am asked occasionally about my covering.",
+        "suggested_fix": "A veces me preguntan por mi cubierta para la cabeza.",
+        "translation_quote": "A veces me preguntan por mi cubierta."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:59:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Comincerò dunque dalla mia infanzia”\",\"severity\":\"minor\",\"source_quote\":\"“we were not plain people”\",\"suggested_fix\":\"Replace «non appartenevamo a una comunità mennonita «plain»» with a clear Italian rendering of the source’s description, such as «non eravamo mennoniti di tradizione semplice»; avoid leaving “plain” untranslated.\",\"translation_quote\":\"“non appartenevamo a una comunità mennonita «plain»”\"},{\"location\":\"HTML, paragraph beginning “Il 29 settembre”\",\"severity\":\"minor\",\"source_quote\":\"“His name Joshua means ‘Jehovah saves.’”\",\"suggested_fix\":\"Use «Geova salva» (or another conventional Italian rendering of the divine name) for the stated meaning of Joshua’s name.\",\"translation_quote\":\"“Il nome Joshua significa «Il Signore salva».”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 908,
+    "content_evidence_truncated": false,
+    "content_sha256": "1b4fe2b9ce3ff64321c0b698bcf164b4a017026866202623f93c7eff7fec5397",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1189,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 962,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9809,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12101
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

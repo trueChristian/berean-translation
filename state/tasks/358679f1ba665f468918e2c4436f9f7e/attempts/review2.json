@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:59:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, opening stanza\",\"severity\":\"minor\",\"source_quote\":\"The fathers are encouraged, and those alone in life,\",\"suggested_fix\":\"Die Väter werden ermutigt, ebenso die, die allein durchs Leben gehen,\",\"translation_quote\":\"Die Väter werden angesprochen, ebenso die Unverheirateten,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 360,
+    "content_evidence_truncated": false,
+    "content_sha256": "1f181df2d88ba9598fca53f5700ef197751cdc309e44087d46d6ed6b3ef0d4f9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 761,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4359,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3256,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5227
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

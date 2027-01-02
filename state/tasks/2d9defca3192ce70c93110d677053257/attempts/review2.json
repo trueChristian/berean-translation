@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:59:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf yang dimulai “Saya mengkhawatirkan kalian”\",\"severity\":\"major\",\"source_quote\":\"“I fear, lest by any means, as the serpent beguiled Eve through his subtlety, so your minds should be corrupted from the simplicity that is in Christ.”\",\"suggested_fix\":\"Ganti kutipan menjadi: “Aku takut, kalau-kalau pikiranmu dirusak dan dijauhkan dari kesederhanaan yang ada dalam Kristus, sama seperti Hawa diperdaya oleh ular melalui kelicikannya.”\",\"translation_quote\":\"“Aku takut, kalau-kalau pikiranmu disesatkan dari kesetiaan dan kemurnian yang sejati kepada Kristus, sama seperti Hawa diperdaya oleh ular melalui kelicikannya.”\"},{\"location\":\"Kalimat pembuka pada paragraf yang dimulai “Saya mengkhawatirkan kalian”\",\"severity\":\"minor\",\"source_quote\":\"“I am jealous over you, brethren, with a godly jealously.”\",\"suggested_fix\":\"Ubah menjadi: “Aku cemburu terhadap kalian, saudara-saudara, dengan kecemburuan yang ilahi.”\",\"translation_quote\":\"“Saya mengkhawatirkan kalian, saudara-saudara, dengan kecemburuan ilahi.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1128,
+    "content_evidence_truncated": false,
+    "content_sha256": "83a52788046bb589e733c3a65bfd18a75416cd68cc1b6c20f29d1da6d12bc215",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1052,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13622,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13619,
+        "cached_tokens": 0
+      },
+      "total_tokens": 14674
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “আজ সকালে আমি ঠিক সেই অবস্থায় আছি”",
+      "severity": "minor",
+      "source_quote": "My trust is under the shadow of my Savior.",
+      "suggested_fix": "আমার আস্থা আমার ত্রাণকর্তার ছায়াতলে।",
+      "translation_quote": "আমার আশ্রয় আমার ত্রাণকর্তার ছায়াতলে।"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

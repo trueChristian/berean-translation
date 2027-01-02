@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a26c696cb1b64ad8909188c1d15ddbdc",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 3711
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2689,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1586,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3233
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article, paragraph 4",
-      "severity": "major",
-      "source_quote": "“this remote, unreached African tribe”",
-      "suggested_fix": "Replace «ανεπηρέαστη από το ευαγγέλιο» with «που δεν είχε προσεγγιστεί με το ευαγγέλιο» to convey that the tribe had not yet been reached with the gospel.",
-      "translation_quote": "«αυτή την απομακρυσμένη, ανεπηρέαστη από το ευαγγέλιο αφρικανική φυλή»"
-    },
-    {
-      "location": "Article, paragraph 4",
-      "severity": "minor",
-      "source_quote": "“the Lord smote his heart”",
-      "suggested_fix": "Consider «ο Κύριος τον έλεγξε βαθιά» to convey the sense of conviction in this context.",
-      "translation_quote": "«ο Κύριος άγγιξε την καρδιά του»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T19:59:25+00:00",
   "id": "35ef47506f61bb6d047a990081e122b9",
   "issue_id": "41c5b6cc-f63c-5044-a15f-dd5847aa3f25",
   "language": "ell",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08627,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "eedda1627ea950312823c459c37ed1ff5b4c0769528ae29ff0495450db6aba2f",
   "translation_model_actual": "gpt-6-luna"

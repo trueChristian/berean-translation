@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a26c696cb1b64ad8909188c1d15ddbdc",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 6608
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 513,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 384,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4639,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3536,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5152
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 1",
+      "location": "Paragraph beginning «Kanskje er du som meg»",
       "severity": "minor",
-      "source_quote": "“ingratitude is a root of many horrible sins”",
-      "suggested_fix": "Change «utakknemlighet er roten til mange fryktelige synder» to «utakknemlighet er en rot til mange fryktelige synder» to preserve that it is one root, not the only root.",
-      "translation_quote": "«utakknemlighet er roten til mange fryktelige synder»"
-    },
-    {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "“In everything give thanks.” (I Thessalonians 5:18)",
-      "suggested_fix": "Replace «Takk for alt» with «Takk under alle forhold» to preserve the instruction to give thanks in every circumstance.",
-      "translation_quote": "«Takk for alt.» (1. Tessaloniker 5:18)"
-    },
-    {
-      "location": "Paragraph 10",
-      "severity": "minor",
-      "source_quote": "“your resolutions”",
-      "suggested_fix": "Replace «nyttårsforsettene dine» with «forsettene dine»; the source does not specify New Year’s resolutions.",
-      "translation_quote": "«nyttårsforsettene dine»"
+      "source_quote": "you simply can’t trust your memory or your resolutions for more than a few minutes",
+      "suggested_fix": "«du rett og slett ikke kan stole på hukommelsen eller forsettene dine i mer enn noen få minutter»",
+      "translation_quote": "«du rett og slett ikke kan stole på hukommelsen eller forsettende dine i mer enn noen få minutter»"
     }
   ],
+  "finished_at": "2027-01-02T19:59:27+00:00",
   "id": "472a6af8b417cd7280cde36ace642b89",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "nob",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.08771,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e1b84313c56bfb0d3b38ecf450b8338f1cd83165b65cfafe8b162a8f3d76b837",
   "translation_model_actual": "gpt-6-luna"

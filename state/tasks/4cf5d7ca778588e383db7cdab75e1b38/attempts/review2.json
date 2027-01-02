@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:59:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading “Holidays”\",\"severity\":\"minor\",\"source_quote\":\"<h2><em>Holidays</em></h2>\",\"suggested_fix\":\"<h2><em>Férias</em></h2>\",\"translation_quote\":\"<h2><em>Feriados</em></h2>\"},{\"location\":\"Paragraph beginning “Repare nas palavras...”\",\"severity\":\"minor\",\"source_quote\":\"“abundantly satisfied”\",\"suggested_fix\":\"Use “plenamente satisfeitos” (and repeat the same expression at the paragraph’s conclusion) to convey the sense of being abundantly satisfied in idiomatic Portuguese.\",\"translation_quote\":\"“fartos da abundância”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 626,
+    "content_evidence_truncated": false,
+    "content_sha256": "4841403caf974e2d4a7b07adb373540a61111f11a746e89773c2701d8bacc7cb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10880,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9777,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11713
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

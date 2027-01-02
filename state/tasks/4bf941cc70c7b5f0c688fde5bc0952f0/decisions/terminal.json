@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «نافع» كلمة علينا أن نتأمل فيها قليلًا",
+      "severity": "minor",
+      "source_quote": "When I worked for an electric company, we had people called “expediters,” a word which comes from the word “expedient.”",
+      "suggested_fix": "«نافع» كلمة علينا أن نتأمل فيها قليلًا. عندما كنت أعمل لدى شركة كهرباء، كان لدينا أشخاص يُسمَّون بالإنجليزية “expediters”، وهي كلمة مشتقة من “expedient”.",
+      "translation_quote": "كان لدينا أشخاص يُسمَّون «مُنجزي المعاملات»، وهي كلمة مشتقة من كلمة «نافع»."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

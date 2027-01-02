@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Houses, paragraph 3",
+      "severity": "major",
+      "source_quote": "we could live in a compound style house",
+      "suggested_fix": "Al vivir entre nuestra gente, durmiendo y comiendo en sus casas cuando estábamos en las aldeas, nos dimos cuenta de que podíamos vivir en una casa de estilo tradicional con patio o recinto, con solo unos pocos ajustes para satisfacer nuestras necesidades específicas.",
+      "translation_quote": "podíamos vivir en una casa de estilo compuesto con solo unos pocos ajustes"
+    },
+    {
+      "location": "Heading “Holidays”",
+      "severity": "minor",
+      "source_quote": "Holidays",
+      "suggested_fix": "<h2><em>Vacaciones</em></h2>",
+      "translation_quote": "<h2><em>Fiestas</em></h2>"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Heading “Holidays”",
+      "severity": "minor",
+      "source_quote": "<h2><em>Holidays</em></h2>",
+      "suggested_fix": "<h2><em>Férias</em></h2>",
+      "translation_quote": "<h2><em>Feriados</em></h2>"
+    },
+    {
+      "location": "Paragraph beginning “Repare nas palavras...”",
+      "severity": "minor",
+      "source_quote": "“abundantly satisfied”",
+      "suggested_fix": "Use “plenamente satisfeitos” (and repeat the same expression at the paragraph’s conclusion) to convey the sense of being abundantly satisfied in idiomatic Portuguese.",
+      "translation_quote": "“fartos da abundância”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf yang dimulai “Saya mengkhawatirkan kalian”",
+      "severity": "major",
+      "source_quote": "“I fear, lest by any means, as the serpent beguiled Eve through his subtlety, so your minds should be corrupted from the simplicity that is in Christ.”",
+      "suggested_fix": "Ganti kutipan menjadi: “Aku takut, kalau-kalau pikiranmu dirusak dan dijauhkan dari kesederhanaan yang ada dalam Kristus, sama seperti Hawa diperdaya oleh ular melalui kelicikannya.”",
+      "translation_quote": "“Aku takut, kalau-kalau pikiranmu disesatkan dari kesetiaan dan kemurnian yang sejati kepada Kristus, sama seperti Hawa diperdaya oleh ular melalui kelicikannya.”"
+    },
+    {
+      "location": "Kalimat pembuka pada paragraf yang dimulai “Saya mengkhawatirkan kalian”",
+      "severity": "minor",
+      "source_quote": "“I am jealous over you, brethren, with a godly jealously.”",
+      "suggested_fix": "Ubah menjadi: “Aku cemburu terhadap kalian, saudara-saudara, dengan kecemburuan yang ilahi.”",
+      "translation_quote": "“Saya mengkhawatirkan kalian, saudara-saudara, dengan kecemburuan ilahi.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

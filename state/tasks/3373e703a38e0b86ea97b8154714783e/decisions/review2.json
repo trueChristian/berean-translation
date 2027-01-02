@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section “Reacties vermijden,” paragraph beginning “In zekere zin”",
+      "severity": "major",
+      "source_quote": "“The only way to avoid reaction is to be rid of all self.”",
+      "suggested_fix": "Vervang “alle eigenbelang kwijt te raken” door “het eigen ik volledig los te laten” (of een vergelijkbare formulering die ‘self’ niet beperkt tot eigenbelang).",
+      "translation_quote": "“De enige manier om reacties te vermijden is alle eigenbelang kwijt te raken.”"
+    },
+    {
+      "location": "Paragraph beginning “We reageren omdat we de gevolgen zien”; and section “De gevolgen van reactiegedrag,” paragraph beginning “Het vierde gevolg”",
+      "severity": "major",
+      "source_quote": "“add a little bit of self-righteousness”; “an increasing self-righteousness”",
+      "suggested_fix": "Vertaal beide voorkomens van “self-righteousness” als “eigengerechtigheid” of “zelfrechtvaardigheid”, bijvoorbeeld: “een beetje eigengerechtigheid” en “toenemende eigengerechtigheid”.",
+      "translation_quote": "“een beetje zelfingenomenheid”; “een toenemende zelfingenomenheid”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

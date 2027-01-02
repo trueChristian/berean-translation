@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f34a914d-4509-40b8-b4dc-ffb8e63010f8",
+    "response_id": "chatcmpl-F1zTi5HItImgdMzozDsB3UVzVVDCC",
+    "usage": {
+      "completion_tokens": 965,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 750,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10192
+    }
+  },
+  "received_at": "2027-01-02T19:59:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Genesi 50:15–21, citazione di Giuseppe (secondo blocco <blockquote>)",
+        "severity": "minor",
+        "source_quote": "“but God meant it unto good”",
+        "suggested_fix": "Sostituire «ma Dio lo ha trasformato in bene» con «ma Dio lo ha voluto per il bene».",
+        "translation_quote": "«ma Dio lo ha trasformato in bene»"
+      },
+      {
+        "location": "Genesi 50:15–21, citazione dei fratelli di Giuseppe (primo blocco <blockquote>)",
+        "severity": "minor",
+        "source_quote": "“Joseph will peradventure hate us”",
+        "suggested_fix": "Per conservare l’idea di una possibile reazione futura, sostituire «Se Giuseppe ci odia» con «Forse Giuseppe ci odierà».",
+        "translation_quote": "«Se Giuseppe ci odia»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

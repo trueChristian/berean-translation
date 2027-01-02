@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a26c696cb1b64ad8909188c1d15ddbdc",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:24+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 15930
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Houses, paragraph beginning “As we lived among our people”",
-      "severity": "major",
-      "source_quote": "“He is the only choice we felt clear with at this time from among the men who are in leadership roles.”",
-      "suggested_fix": "«Entre los hombres que ocupan puestos de liderazgo, es el único que tenemos claro que debe ser ordenado en este momento.»",
-      "translation_quote": "«Entre los hombres que ocupan puestos de liderazgo, es el único en quien sentimos que podemos confiar plenamente en este momento.»"
     },
     {
-      "location": "Hopes, paragraph beginning “Here then is my dream”",
-      "severity": "major",
-      "source_quote": "“we could distribute 100 of these NT tape sets without difficulty in the villages within fifteen miles of Bunbon.”",
-      "suggested_fix": "«podríamos distribuir sin dificultad 100 juegos de estas cintas del Nuevo Testamento en las aldeas situadas a menos de quince millas de Bunbon.»",
-      "translation_quote": "«podríamos distribuir sin dificultad 100 juegos de estas cintas del Nuevo Testamento en las aldeas situadas a quince millas de Bunbon.»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1076,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 881,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10867,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9764,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11943
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Houses, paragraph 3",
+      "severity": "major",
+      "source_quote": "we could live in a compound style house",
+      "suggested_fix": "Al vivir entre nuestra gente, durmiendo y comiendo en sus casas cuando estábamos en las aldeas, nos dimos cuenta de que podíamos vivir en una casa de estilo tradicional con patio o recinto, con solo unos pocos ajustes para satisfacer nuestras necesidades específicas.",
+      "translation_quote": "podíamos vivir en una casa de estilo compuesto con solo unos pocos ajustes"
+    },
+    {
+      "location": "Heading “Holidays”",
+      "severity": "minor",
+      "source_quote": "Holidays",
+      "suggested_fix": "<h2><em>Vacaciones</em></h2>",
+      "translation_quote": "<h2><em>Fiestas</em></h2>"
+    }
+  ],
+  "finished_at": "2027-01-02T19:59:25+00:00",
   "id": "3554f83eeef14ad59f69d480b8815c06",
   "issue_id": "3fba45ba-eb36-49bf-9272-4767bc5087d3",
   "language": "spa",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.092075,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "27d530acf5505607eb6c14583ee7223feb5af2ecfb7bb812c3284c02e6e2a27d",
   "translation_model_actual": "gpt-6-luna"

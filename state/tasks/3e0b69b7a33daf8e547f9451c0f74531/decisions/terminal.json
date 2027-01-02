@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph, sentences 4–5",
+      "severity": "minor",
+      "source_quote": "“a ruler was appointed who was only seventeen years old” / “He was crowned ruler over one of the largest empires”",
+      "suggested_fix": "Use «ηγεμόνας» for the two instances of «κυβερνήτης», e.g. «διορίστηκε ηγεμόνας» and «στέφθηκε ηγεμόνας», to avoid suggesting he was a provincial governor.",
+      "translation_quote": "«διορίστηκε κυβερνήτης ένας μόλις δεκαεπτάχρονος» / «Στέφθηκε κυβερνήτης μιας από τις μεγαλύτερες αυτοκρατορίες»"
+    },
+    {
+      "location": "Tacitus quotation",
+      "severity": "minor",
+      "source_quote": "“the most exquisite tortures”",
+      "suggested_fix": "Replace «τα πιο εκλεπτυσμένα βασανιστήρια» with «τα πιο φρικτά βασανιστήρια» or another idiomatic rendering that conveys the severity of the tortures.",
+      "translation_quote": "«τα πιο εκλεπτυσμένα βασανιστήρια»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

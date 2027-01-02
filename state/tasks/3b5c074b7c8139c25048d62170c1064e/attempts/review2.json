@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:59:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Secondly—and may I add…”; paragraph beginning “If we can act toward our abusers…”\",\"severity\":\"minor\",\"source_quote\":\"“neutralize any re-action of the past”; “delivered from re-action”\",\"suggested_fix\":\"Use a Hebrew rendering that retains the sense of past reaction rather than suggesting a counter-reaction, for example: “תגובתיות מן העבר” in both locations; preserve the existing emphasis markup.\",\"translation_quote\":\"“לנטרל כל תגובה נגדית מן העבר”; “להשתחרר מן התגובה הנגדית”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 672,
+    "content_evidence_truncated": false,
+    "content_sha256": "adcd9bc52cb10ea2cfcf474f35f2e3b75e5b56afc06f8360fcbd44497aa43b69",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 737,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9296,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8193,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10195
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

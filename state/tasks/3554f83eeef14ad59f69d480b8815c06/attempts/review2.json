@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:59:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Houses, paragraph 3\",\"severity\":\"major\",\"source_quote\":\"we could live in a compound style house\",\"suggested_fix\":\"Al vivir entre nuestra gente, durmiendo y comiendo en sus casas cuando estábamos en las aldeas, nos dimos cuenta de que podíamos vivir en una casa de estilo tradicional con patio o recinto, con solo unos pocos ajustes para satisfacer nuestras necesidades específicas.\",\"translation_quote\":\"podíamos vivir en una casa de estilo compuesto con solo unos pocos ajustes\"},{\"location\":\"Heading “Holidays”\",\"severity\":\"minor\",\"source_quote\":\"Holidays\",\"suggested_fix\":\"<h2><em>Vacaciones</em></h2>\",\"translation_quote\":\"<h2><em>Fiestas</em></h2>\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 741,
+    "content_evidence_truncated": false,
+    "content_sha256": "53427d8c1e5b27795eea0e2be6838db2c212c7313d6e328de04a1d4c7d5ba668",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1076,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 881,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10867,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9764,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11943
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

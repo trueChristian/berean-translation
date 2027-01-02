@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:59:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ποίημα, 4η γραμμή\",\"severity\":\"minor\",\"source_quote\":\"To draw thee from the skies.\",\"suggested_fix\":\"Να σε απομακρύνουν απ’ τους ουρανούς.\",\"translation_quote\":\"να σε τραβήξουν απ’ τους ουρανούς.\"},{\"location\":\"Παράγραφος που αρχίζει «Αναρωτιέμαι»\",\"severity\":\"minor\",\"source_quote\":\"I have to wonder just how many people can we have a meaningful, deep, heart-to-heart, Christian relationship with?\",\"suggested_fix\":\"Αναρωτιέμαι, με πόσους ανθρώπους μπορούμε να έχουμε μια ουσιαστική, βαθιά, ειλικρινή, χριστιανική σχέση;\",\"translation_quote\":\"Αναρωτιέμαι, πόσους ανθρώπους μπορούμε να έχουμε μια ουσιαστική, βαθιά, ειλικρινή, χριστιανική σχέση;\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1004,
+    "content_evidence_truncated": false,
+    "content_sha256": "6dc8d040de781c6ffa7a48a0561b7d1fb5a8080b8aa520af2230e369c9c59a1c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16053,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14950,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16802
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

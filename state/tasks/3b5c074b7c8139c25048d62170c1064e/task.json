@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a26c696cb1b64ad8909188c1d15ddbdc",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:25+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 13911
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 899,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 737,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9296,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8193,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10195
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “We may have a legalistic bishop”; paragraph beginning “This happens because…”",
-      "severity": "major",
-      "source_quote": "“We may have a legalistic bishop or a legalistic church” and “we will become legalistic”",
-      "suggested_fix": "Replace each instance of חוקי with a term meaning legalistic, such as פורמליסטי or קפדן מבחינה הלכתית, and adjust agreement as needed.",
-      "translation_quote": "“ייתכן שהיה לנו בישוף חוקי או כנסייה חוקית” and “נהיה חוקיים”"
-    },
-    {
-      "location": "Paragraph beginning “The problem is not in the ‘action’”; paragraph beginning “Secondly—and may I add…”; final paragraph",
+      "location": "Paragraph beginning “Secondly—and may I add…”; paragraph beginning “If we can act toward our abusers…”",
       "severity": "minor",
-      "source_quote": "“the ‘re-’ part of reaction”; “neutralize any re-action”; “delivered from re-action”",
-      "suggested_fix": "Make the Hebrew wordplay intelligible and grammatical in each occurrence, for example by explaining that the prefix re- conveys reversal; avoid the malformed form תגובהה.",
-      "translation_quote": "“החלק ״תגובה״” and “<u>תגובה</u>ה”"
+      "source_quote": "“neutralize any re-action of the past”; “delivered from re-action”",
+      "suggested_fix": "Use a Hebrew rendering that retains the sense of past reaction rather than suggesting a counter-reaction, for example: “תגובתיות מן העבר” in both locations; preserve the existing emphasis markup.",
+      "translation_quote": "“לנטרל כל תגובה נגדית מן העבר”; “להשתחרר מן התגובה הנגדית”"
     }
   ],
+  "finished_at": "2027-01-02T19:59:26+00:00",
   "id": "3b5c074b7c8139c25048d62170c1064e",
   "issue_id": "41c5b6cc-f63c-5044-a15f-dd5847aa3f25",
   "language": "heb",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.090245,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8a406518a6379b21ece5b647ff4de0c4d06f27d99e16accc338a50ee84ebdf19",
   "translation_model_actual": "gpt-6-luna"

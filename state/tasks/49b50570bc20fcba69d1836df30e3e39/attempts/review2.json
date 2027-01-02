@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:59:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Ο Θεός μάς έχει προμηθεύσει…”\",\"severity\":\"major\",\"source_quote\":\"“Not only can we be conquerors, but our faith in God can cause us to face the battle singing”\",\"suggested_fix\":\"«Όχι μόνο μπορούμε να είμαστε νικητές, αλλά η πίστη μας στον Θεό μπορεί να μας κάνει να αντιμετωπίζουμε τη μάχη τραγουδώντας»\",\"translation_quote\":\"“Δεν μπορούμε μόνο να είμαστε νικητές, αλλά η πίστη μας στον Θεό μπορεί να μας κάνει να αντιμετωπίζουμε τη μάχη τραγουδώντας”\"},{\"location\":\"Paragraph beginning “Πιστεύουμε πραγματικά…”\",\"severity\":\"major\",\"source_quote\":\"“For the wages of sin is death …” (Ro. 8:23)\",\"suggested_fix\":\"Διατηρήστε την παραπομπή όπως είναι τυπωμένη στην πηγή: (Ρωμ. 8:23).\",\"translation_quote\":\"“Επειδή ο μισθός της αμαρτίας είναι θάνατος …” (Ρωμ. 6:23)\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1232,
+    "content_evidence_truncated": false,
+    "content_sha256": "3d6b8df02cec77721a4b39f8aa9c3961380eb435d4ce896ae0936de13edf9042",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7567,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6464,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8293
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

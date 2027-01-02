@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:59:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Kanskje er du som meg»\",\"severity\":\"minor\",\"source_quote\":\"you simply can’t trust your memory or your resolutions for more than a few minutes\",\"suggested_fix\":\"«du rett og slett ikke kan stole på hukommelsen eller forsettene dine i mer enn noen få minutter»\",\"translation_quote\":\"«du rett og slett ikke kan stole på hukommelsen eller forsettende dine i mer enn noen få minutter»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 491,
+    "content_evidence_truncated": false,
+    "content_sha256": "f687984a58e40d26323c411e2d32166f40fff755810579feb5737fa19cdf6f58",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 513,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 384,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4639,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3536,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5152
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

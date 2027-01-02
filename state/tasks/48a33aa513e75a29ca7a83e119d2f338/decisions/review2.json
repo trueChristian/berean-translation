@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Ποίημα, 4η γραμμή",
+      "severity": "minor",
+      "source_quote": "To draw thee from the skies.",
+      "suggested_fix": "Να σε απομακρύνουν απ’ τους ουρανούς.",
+      "translation_quote": "να σε τραβήξουν απ’ τους ουρανούς."
+    },
+    {
+      "location": "Παράγραφος που αρχίζει «Αναρωτιέμαι»",
+      "severity": "minor",
+      "source_quote": "I have to wonder just how many people can we have a meaningful, deep, heart-to-heart, Christian relationship with?",
+      "suggested_fix": "Αναρωτιέμαι, με πόσους ανθρώπους μπορούμε να έχουμε μια ουσιαστική, βαθιά, ειλικρινή, χριστιανική σχέση;",
+      "translation_quote": "Αναρωτιέμαι, πόσους ανθρώπους μπορούμε να έχουμε μια ουσιαστική, βαθιά, ειλικρινή, χριστιανική σχέση;"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

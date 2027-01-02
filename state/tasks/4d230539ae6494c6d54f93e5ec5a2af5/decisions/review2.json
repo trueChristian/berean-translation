@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "when they were hunted down like wild beasts",
+      "suggested_fix": "حين كانوا يُطارَدون كالحيوانات البرية",
+      "translation_quote": "حين كانوا يُطارَدون كالحيوانات المفترسة"
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "minor",
+      "source_quote": "My charter, my rights, and my treasures are all in heaven",
+      "suggested_fix": "فميثاقي وحقوقي وكنوزي كلها في السماء",
+      "translation_quote": "فامتيازي وحقوقي وكنوزي كلها في السماء"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3d5f1d39-fdc8-409e-b6d0-219e6c2a7f58",
+    "response_id": "chatcmpl-F1zTiQBw7N1Bb6IjaxM8tkOVFLDD5",
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 489,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6674,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8528
+    }
+  },
+  "received_at": "2027-01-02T19:59:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph, sentences 4–5",
+        "severity": "minor",
+        "source_quote": "“a ruler was appointed who was only seventeen years old” / “He was crowned ruler over one of the largest empires”",
+        "suggested_fix": "Use «ηγεμόνας» for the two instances of «κυβερνήτης», e.g. «διορίστηκε ηγεμόνας» and «στέφθηκε ηγεμόνας», to avoid suggesting he was a provincial governor.",
+        "translation_quote": "«διορίστηκε κυβερνήτης ένας μόλις δεκαεπτάχρονος» / «Στέφθηκε κυβερνήτης μιας από τις μεγαλύτερες αυτοκρατορίες»"
+      },
+      {
+        "location": "Tacitus quotation",
+        "severity": "minor",
+        "source_quote": "“the most exquisite tortures”",
+        "suggested_fix": "Replace «τα πιο εκλεπτυσμένα βασανιστήρια» with «τα πιο φρικτά βασανιστήρια» or another idiomatic rendering that conveys the severity of the tortures.",
+        "translation_quote": "«τα πιο εκλεπτυσμένα βασανιστήρια»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

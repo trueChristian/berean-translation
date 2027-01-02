@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4450785c-3a7b-4003-a2c4-215c9455f023",
+    "response_id": "chatcmpl-F1zThXhmTYouPNOB8qTw7BTbFcHjb",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3194
+    }
+  },
+  "received_at": "2027-01-02T19:59:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "List item 2 and the second blockquote",
+        "severity": "minor",
+        "source_quote": "“Servanthood” / “Servanthood”",
+        "suggested_fix": "Use a Hebrew term conveying the state or role of being a servant, such as ״מעמד של משרת״, in both places; the following sentence can continue to describe serving others.",
+        "translation_quote": "״שירות לאחרים״ / ״שירות לאחרים״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

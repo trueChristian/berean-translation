@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a26c696cb1b64ad8909188c1d15ddbdc",
   "campaign": "auto-7f0add8bfa4ecf4ec6308491de7831ded60fcebf1cb236c30e037d82d1553f61",
   "created_at": "2026-12-04T12:38:23+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 34313
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1359,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1315,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 22582,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 21479,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 23941
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Opening bold Scripture quotation",
-      "severity": "major",
-      "source_quote": "Young men likewise exhort to be sober minded. Titus 2:6",
-      "suggested_fix": "גם את הצעירים הפצר להיות מיושבים בדעתם. טיטוס ב׳:6",
-      "translation_quote": "גם את הצעירים הפצר להרחיק מחשבותיהם מן ההוללות. טיטוס ב׳:6"
-    },
-    {
-      "location": "Paragraph beginning “Young people should not be solicitous…”",
-      "severity": "major",
-      "source_quote": "Be not “desirous of dainties, for they are deceitful meat.” Pr. 23:3",
-      "suggested_fix": "אל תהיו ״להוטים אחר מעדנים, כי הם מאכל מתעה״. משלי כ״ג:3",
-      "translation_quote": "אל תהיו ״בזוללי בשר למו״. משלי כ״ג:3"
-    },
-    {
-      "location": "Paragraph beginning “The body is made to be a servant…”",
-      "severity": "major",
-      "source_quote": "“he that delicately brings up his servant from a child, shall have him become his son at the length.” Pr. 29:21",
-      "suggested_fix": "״המפנק את עבדו מנעוריו, באחרית יהיה לו לבן״. משלי כ״ט:21",
-      "translation_quote": "״מפנק מנוער עבדו, ואחריתו יהיה מנון״. משלי כ״ט:21"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T19:59:27+00:00",
   "id": "477ccdb26db397c9ef32a5b9c68a8406",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "heb",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.137243,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "dfe3b5f800ee5632acebcf447a2dc924628e9725141cce0d21cdce45239d3c54",
   "translation_model_actual": "gpt-6-luna"

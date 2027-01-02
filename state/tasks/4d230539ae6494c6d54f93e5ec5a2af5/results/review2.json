@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1008093c-587a-4596-9235-c79150a5927b",
+    "response_id": "chatcmpl-F1zTifX5X8xPTXVSxwfDygAmn2g8b",
+    "usage": {
+      "completion_tokens": 827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3680,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2577,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4507
+    }
+  },
+  "received_at": "2027-01-02T19:59:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "when they were hunted down like wild beasts",
+        "suggested_fix": "حين كانوا يُطارَدون كالحيوانات البرية",
+        "translation_quote": "حين كانوا يُطارَدون كالحيوانات المفترسة"
+      },
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "My charter, my rights, and my treasures are all in heaven",
+        "suggested_fix": "فميثاقي وحقوقي وكنوزي كلها في السماء",
+        "translation_quote": "فامتيازي وحقوقي وكنوزي كلها في السماء"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

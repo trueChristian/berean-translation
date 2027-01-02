@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c597677b-f5e4-4925-ab5e-4b809453b884",
+    "response_id": "chatcmpl-F1zTiOkaY87GUi988dAV1XDy54IU5",
+    "usage": {
+      "completion_tokens": 995,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 864,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9466,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8363,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10461
+    }
+  },
+  "received_at": "2027-01-02T19:59:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aya ya kwanza",
+        "severity": "major",
+        "source_quote": "“Corporate State of Michigan and the United States.”",
+        "suggested_fix": "Badili “Shirikisho la Jimbo la Michigan na Marekani” kuwa maneno yanayohifadhi maana ya serikali inayoendeshwa kama shirika, kwa mfano: “Jimbo la Michigan na Marekani kama mashirika.”",
+        "translation_quote": "“Shirikisho la Jimbo la Michigan na Marekani.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

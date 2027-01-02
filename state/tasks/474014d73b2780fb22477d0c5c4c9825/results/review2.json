@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ff54ead1-0a17-4416-840d-0efec2192527",
+    "response_id": "chatcmpl-F1zTi1MWA28d6hsVn0s7DCkxPnNVw",
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 855,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3219
+    }
+  },
+  "received_at": "2027-01-02T19:59:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza 5, final two lines",
+        "severity": "major",
+        "source_quote": "Since I cannot remove it, / I shall try to improve it.",
+        "suggested_fix": "Kwa kuwa siwezi kuiondoa chembe hiyo, / Nitajaribu kuiboresha.",
+        "translation_quote": "Kwa kuwa siwezi kuliondoa, / Nitajaribu kuliboresha."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

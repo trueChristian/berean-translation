@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T19:59:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «نافع» كلمة علينا أن نتأمل فيها قليلًا\",\"severity\":\"minor\",\"source_quote\":\"When I worked for an electric company, we had people called “expediters,” a word which comes from the word “expedient.”\",\"suggested_fix\":\"«نافع» كلمة علينا أن نتأمل فيها قليلًا. عندما كنت أعمل لدى شركة كهرباء، كان لدينا أشخاص يُسمَّون بالإنجليزية “expediters”، وهي كلمة مشتقة من “expedient”.\",\"translation_quote\":\"كان لدينا أشخاص يُسمَّون «مُنجزي المعاملات»، وهي كلمة مشتقة من كلمة «نافع».\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 786,
+    "content_evidence_truncated": false,
+    "content_sha256": "c63e4a9d8827f3a6265db599f449cdd2d160bc8bb857aa59bcda802961592b47",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 975,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 793,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10509,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9406,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11484
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

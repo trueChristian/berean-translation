@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f292b9bc-b15c-4c9c-a46f-cd98221d4111",
+    "response_id": "chatcmpl-F1zThQT0BYzPuHq6juWdDEiFuA2vL",
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 731,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9903
+    }
+  },
+  "received_at": "2027-01-02T19:59:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section “Reacties vermijden,” paragraph beginning “In zekere zin”",
+        "severity": "major",
+        "source_quote": "“The only way to avoid reaction is to be rid of all self.”",
+        "suggested_fix": "Vervang “alle eigenbelang kwijt te raken” door “het eigen ik volledig los te laten” (of een vergelijkbare formulering die ‘self’ niet beperkt tot eigenbelang).",
+        "translation_quote": "“De enige manier om reacties te vermijden is alle eigenbelang kwijt te raken.”"
+      },
+      {
+        "location": "Paragraph beginning “We reageren omdat we de gevolgen zien”; and section “De gevolgen van reactiegedrag,” paragraph beginning “Het vierde gevolg”",
+        "severity": "major",
+        "source_quote": "“add a little bit of self-righteousness”; “an increasing self-righteousness”",
+        "suggested_fix": "Vertaal beide voorkomens van “self-righteousness” als “eigengerechtigheid” of “zelfrechtvaardigheid”, bijvoorbeeld: “een beetje eigengerechtigheid” en “toenemende eigengerechtigheid”.",
+        "translation_quote": "“een beetje zelfingenomenheid”; “een toenemende zelfingenomenheid”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

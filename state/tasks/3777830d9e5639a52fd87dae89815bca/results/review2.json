@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "278b47a2-8377-4448-bde6-f7e8def3ac9c",
+    "response_id": "chatcmpl-F1zTikjH3DVPz6mwKoGhqu9DLlJn1",
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 762,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12308,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11205,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13186
+    }
+  },
+  "received_at": "2027-01-02T19:59:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “আজ সকালে আমি ঠিক সেই অবস্থায় আছি”",
+        "severity": "minor",
+        "source_quote": "My trust is under the shadow of my Savior.",
+        "suggested_fix": "আমার আস্থা আমার ত্রাণকর্তার ছায়াতলে।",
+        "translation_quote": "আমার আশ্রয় আমার ত্রাণকর্তার ছায়াতলে।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
