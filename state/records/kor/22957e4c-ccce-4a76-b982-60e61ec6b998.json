@@ -32,6 +32,12 @@
       "event": "automatic_requested",
       "previous_task": "2caad475a4940e7f38a202d85683c519",
       "task": "067c4028affbc99e1e5bccc5a8dbd909"
+    },
+    {
+      "at": "2027-01-02T05:16:37+00:00",
+      "event": "not_ready",
+      "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[28]: source /article[1]/p[13]/em[1] ('start', 'em', ()); translation /article[1]/p[13] ('end', 'p')",
+      "task": "067c4028affbc99e1e5bccc5a8dbd909"
     }
   ],
   "language": "kor",
