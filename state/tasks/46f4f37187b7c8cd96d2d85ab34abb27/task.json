@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "04c93eaf339644d094db8b4d3582f4bb",
   "campaign": "auto-0f9a25044db1bc7b56da2dabbe76dda79981eb36b1a12363dd70d90c785ba67f",
   "created_at": "2027-01-02T13:10:32+00:00",
   "events": [
@@ -28,18 +27,40 @@
         },
         "total_tokens": 4325
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 487,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 109,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3163,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2060,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3650
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Poème, ligne « He ate with publicans »",
+      "location": "translation.html — passage de « je devais accepter de renoncer » à « en Son nom »",
       "severity": "major",
-      "source_quote": "He ate with publicans",
-      "suggested_fix": "Il a mangé avec les collecteurs d’impôts",
-      "translation_quote": "Il a mangé avec les péagers"
+      "source_quote": "I must be willing to give up / my selfish convenient little world / and mingle with the lost ones— / minister to their needs, / heal their wounds, / share their sorrows, / and offer a cup of water / in His name.",
+      "suggested_fix": "Conserver les balises et les espaces d’indentation, mais remplacer « et à me mêler aux perdus » par « et de me mêler aux perdus », « à répondre à leurs besoins » par « de répondre à leurs besoins », « à panser leurs blessures » par « de panser leurs blessures », « à partager leurs chagrins » par « de partager leurs chagrins » et « et à leur offrir un verre d’eau » par « et de leur offrir un verre d’eau ». Ces actions dépendront ainsi d’« accepter », et non de « renoncer ».",
+      "translation_quote": "je devais accepter de renoncer<br>\n&nbsp;&nbsp;&nbsp;&nbsp;à mon petit monde égoïste et confortable<br>\n&nbsp;&nbsp;&nbsp;&nbsp;et à me mêler aux perdus —<br>\n&nbsp;&nbsp;&nbsp;&nbsp;à répondre à leurs besoins,<br>\n&nbsp;&nbsp;&nbsp;&nbsp;à panser leurs blessures,<br>\n&nbsp;&nbsp;&nbsp;&nbsp;à partager leurs chagrins,<br>\n&nbsp;&nbsp;&nbsp;&nbsp;et à leur offrir un verre d’eau<br>\n&nbsp;&nbsp;&nbsp;&nbsp;en Son nom."
     }
   ],
+  "finished_at": "2027-01-02T14:37:24+00:00",
   "id": "46f4f37187b7c8cd96d2d85ab34abb27",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "fra",
@@ -128,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/d1c69b8b64fbb6bd3d477e086e88633ba79ca336e98de3ebc4b4e70183142779.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +167,7 @@
     "total_reserved_usd": 0.543892,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "aad921ec68edfd469d75ca4d175beab0aade592bea3897f2be6f02b4ace663fd",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b9932faa-8f02-4c0b-8f29-ea4c76ffedf0",
+    "response_id": "chatcmpl-F1uSp7CBZLyiiY03dTKiVSsoQkiDi",
+    "usage": {
+      "completion_tokens": 353,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 159,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13206,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13203,
+        "cached_tokens": 0
+      },
+      "total_tokens": 13559
+    }
+  },
+  "received_at": "2027-01-02T14:37:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文中以“但请想想一位作者所说的话”及“这个人家里大概也有电视”开头的两段",
+        "severity": "major",
+        "source_quote": "“Flirting, sensual photos …”; “sensual, wicked, and defiling commercials”",
+        "suggested_fix": "将“调情、煽情的照片……”改为“调情、带有色情意味的照片……”；将“煽情、邪恶、污秽的广告”改为“带有色情意味、邪恶、污秽的广告”。保留原有 HTML 结构。",
+        "translation_quote": "“调情、煽情的照片……”；“煽情、邪恶、污秽的广告”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

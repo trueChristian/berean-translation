@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "04c93eaf339644d094db8b4d3582f4bb",
   "campaign": "auto-0f9a25044db1bc7b56da2dabbe76dda79981eb36b1a12363dd70d90c785ba67f",
   "created_at": "2027-01-02T13:10:32+00:00",
   "events": [
@@ -28,25 +27,39 @@
         },
         "total_tokens": 20892
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 278,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 164,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13862,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12759,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14140
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “Should we just try to tame this monster?”",
-      "severity": "major",
-      "source_quote": "“make not provision for the flesh, to fulfil the lusts thereof.”",
-      "suggested_fix": "Replace the quotation with: <em>״אל תספקו את צורכי הבשר כדי למלא את תאוותיו.״</em>",
-      "translation_quote": "״אל תדאגו לבשר כדי למלא את תאוותיו.״"
-    },
-    {
-      "location": "Paragraph beginning “Jesus said,” quoting Mark 4:18–19",
-      "severity": "major",
-      "source_quote": "“the deceitfulness of riches”",
-      "suggested_fix": "Replace ״פיתוי העושר״ with ״מרמת העושר״ to convey the source’s meaning of riches deceiving people.",
-      "translation_quote": "״פיתוי העושר״"
+      "location": "translation.html — p.poem, השורה השנייה",
+      "severity": "minor",
+      "source_quote": "Ten thousand foes arise,",
+      "suggested_fix": "החליפו את ״רבבות אויבים קמים״ ב־״עשרת אלפים אויבים קמים״, תוך שמירה על תגיות ה־HTML.",
+      "translation_quote": "רבבות אויבים קמים,"
     }
   ],
+  "finished_at": "2027-01-02T14:37:24+00:00",
   "id": "7d79175ed91c2f234eb525b6473e1486",
   "issue_id": "445343a4-be17-4610-a1af-e3e197cb048d",
   "language": "heb",
@@ -135,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/99e31a717176e0fa16c545730ab9930df0c51cd9469fc0ddcfc7170a719b9c9b.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +166,7 @@
     "total_reserved_usd": 0.989474,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d934f7a8e553b330a7f371ac9055f87f588195effe38be42210e1e00f945bc91",
   "translation_model_actual": "gpt-6.1-sol"

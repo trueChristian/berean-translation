@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — p.poem, השורה השנייה",
+      "severity": "minor",
+      "source_quote": "Ten thousand foes arise,",
+      "suggested_fix": "החליפו את ״רבבות אויבים קמים״ ב־״עשרת אלפים אויבים קמים״, תוך שמירה על תגיות ה־HTML.",
+      "translation_quote": "רבבות אויבים קמים,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

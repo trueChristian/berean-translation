@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T14:37:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — p.poem, השורה השנייה\",\"severity\":\"minor\",\"source_quote\":\"Ten thousand foes arise,\",\"suggested_fix\":\"החליפו את ״רבבות אויבים קמים״ ב־״עשרת אלפים אויבים קמים״, תוך שמירה על תגיות ה־HTML.\",\"translation_quote\":\"רבבות אויבים קמים,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 417,
+    "content_evidence_truncated": false,
+    "content_sha256": "de59451649d0a7403f08edb6274ae7d36219bdcc9b4e5b58c94e20ca1c89596f",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 278,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 164,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13862,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12759,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14140
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
