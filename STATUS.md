@@ -2,7 +2,7 @@
 
 Generated from the pinned source catalogue and durable work records. No API call is made by this report.
 
-Generated: 2027-01-02T14:39:15+00:00.
+Generated: 2027-01-02T14:48:22+00:00.
 Published means an accepted translation is exportable here; live deployment is verified separately.
 Target categories are disjoint. Accepted publications remain published during replacement work. Source-stale versions and replacement outcomes are reported separately.
 Ready means source-compatible and exportable here; live deployment is verified separately.
@@ -10,7 +10,7 @@ Finished means processing has stopped, not that every requested translation pass
 
 Observed English revision: `d9c815975966c7850cf4b10ad7245f8526f2a5a1`
 
-Total target: 23560 article/language pairs. published: 13431 | unstarted: 0 | queued: 10118 | active: 9 | held without publication: 2.
+Total target: 23560 article/language pairs. published: 13431 | unstarted: 0 | queued: 10120 | active: 9 | held without publication: 0.
 
 Last collection: 2027-01-02T14:38:54+00:00; newly published: 3; stop reason: wait_budget_exhausted; submitted batches remaining: 2.
 
@@ -19,10 +19,10 @@ New API batch submissions are spaced by 180 seconds. The next interval opens at 
 ## Monthly spending pace
 
 UTC month: 2027-01. Monthly limit: $120.000000. Allowance is released continuously across the actual calendar month.
-Released so far: $6.236276. Recorded usage at frozen prices: $5.298596. Unresolved request reservations: $0.478379.
-Available for a new request: $0.459301. Remaining monthly headroom: $114.223025.
+Released so far: $6.260597. Recorded usage at frozen prices: $5.298596. Unresolved request reservations: $0.478379.
+Available for a new request: $0.483622. Remaining monthly headroom: $114.223025.
 Reservations are conservative potential charges, not a provider invoice. Collection, reconciliation and publication continue while new purchases wait.
-Calculated at 2027-01-02T14:39:53.693701+00:00. [Detailed allowance and accounting diagnostics](state/monthly-budget-status.json).
+Calculated at 2027-01-02T14:48:56.532092+00:00. [Detailed allowance and accounting diagnostics](state/monthly-budget-status.json).
 
 | Issue selector | Articles | Published / target | Unstarted | Queued / admission | Active | Held without publication | Source stale | Failed replacements |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -74,7 +74,7 @@ Calculated at 2027-01-02T14:39:53.693701+00:00. [Detailed allowance and accounti
 | `heartbeat-remnant-2010-09` | 13 | 214 / 260 | 0 | 46 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-07` | 13 | 260 / 260 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-05` | 9 | 0 / 180 | 0 | 180 | 0 | 0 | 0 | 0 |
-| `heartbeat-remnant-2009-10` | 15 | 67 / 300 | 0 | 231 | 0 | 2 | 0 | 0 |
+| `heartbeat-remnant-2009-10` | 15 | 67 / 300 | 0 | 233 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2009-07` | 11 | 0 / 220 | 0 | 220 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2009-04` | 14 | 246 / 280 | 0 | 34 | 0 | 0 | 0 | 0 |
 | `heartbeat-remnant-2009-01` | 10 | 0 / 200 | 0 | 200 | 0 | 0 | 0 | 0 |
@@ -132,11 +132,11 @@ Calculated at 2027-01-02T14:39:53.693701+00:00. [Detailed allowance and accounti
 
 | Language | Published / source articles | Unstarted | Queued / admission | Active | Held without publication | Source stale | Failed replacements | Human reviewed | Corrected candidates |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `cmn` (zh-Hans) | 646 / 1178 | 0 | 530 | 1 | 1 | 8 | 5 | 0 | 180 |
+| `cmn` (zh-Hans) | 646 / 1178 | 0 | 531 | 1 | 0 | 8 | 5 | 0 | 180 |
 | `hin` (hi) | 652 / 1178 | 0 | 526 | 0 | 0 | 7 | 7 | 0 | 207 |
 | `spa` (es) | 695 / 1178 | 0 | 483 | 0 | 0 | 10 | 5 | 0 | 175 |
 | `ara` (ar) | 668 / 1178 | 0 | 510 | 0 | 0 | 7 | 9 | 0 | 218 |
-| `fra` (fr) | 685 / 1178 | 0 | 491 | 1 | 1 | 9 | 9 | 0 | 184 |
+| `fra` (fr) | 685 / 1178 | 0 | 492 | 1 | 0 | 9 | 9 | 0 | 184 |
 | `ben` (bn) | 659 / 1178 | 0 | 519 | 0 | 0 | 8 | 7 | 0 | 183 |
 | `por` (pt) | 693 / 1178 | 0 | 484 | 1 | 0 | 9 | 6 | 0 | 160 |
 | `ind` (id) | 689 / 1178 | 0 | 488 | 1 | 0 | 12 | 6 | 0 | 180 |
@@ -1119,11 +1119,11 @@ Every source issue and configured language appears, including unstarted work. Re
 | `heartbeat-remnant-2010-05` | `ell` | 0 / 9 | 0 | 9 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-05` | `swe` | 0 / 9 | 0 | 9 | 0 | 0 | 0 |
 | `heartbeat-remnant-2010-05` | `nob` | 0 / 9 | 0 | 9 | 0 | 0 | 0 |
-| `heartbeat-remnant-2009-10` | `cmn` | 2 / 15 | 0 | 12 | 0 | 1 | 0 |
+| `heartbeat-remnant-2009-10` | `cmn` | 2 / 15 | 0 | 13 | 0 | 0 | 0 |
 | `heartbeat-remnant-2009-10` | `hin` | 4 / 15 | 0 | 11 | 0 | 0 | 0 |
 | `heartbeat-remnant-2009-10` | `spa` | 6 / 15 | 0 | 9 | 0 | 0 | 0 |
 | `heartbeat-remnant-2009-10` | `ara` | 0 / 15 | 0 | 15 | 0 | 0 | 0 |
-| `heartbeat-remnant-2009-10` | `fra` | 5 / 15 | 0 | 9 | 0 | 1 | 0 |
+| `heartbeat-remnant-2009-10` | `fra` | 5 / 15 | 0 | 10 | 0 | 0 | 0 |
 | `heartbeat-remnant-2009-10` | `ben` | 4 / 15 | 0 | 11 | 0 | 0 | 0 |
 | `heartbeat-remnant-2009-10` | `por` | 4 / 15 | 0 | 11 | 0 | 0 | 0 |
 | `heartbeat-remnant-2009-10` | `ind` | 4 / 15 | 0 | 11 | 0 | 0 | 0 |
@@ -2194,7 +2194,7 @@ Progressing repairs can continue beyond three historical cycles. Repeated or unc
 Accepted shared allocations: $6.000000 across 6 runs. Allocations are not recycled after failure or cancellation.
 Separately authorized manual workflow allocations: $160.000000 across 10 accepted runs. Historical per-campaign allocations remain audit data. Current global spending controls apply to new purchases.
 [Recovery frontier](RECOVERY.json) lists missing work, admission holds, latest task outcomes and explicit blocking reasons. It is a derived report, not spending authority.
-active: 10281 | already_translated: 106 | eligible_automatic: 2 | human_reviewed_or_edited_protected: 2
+active: 10281 | already_translated: 106 | human_reviewed_or_edited_protected: 2 | pending_automatic_admission: 2
 A finished original campaign remains historical; current publication readiness is shown in the issue/language rows.
 
 ## Preserved overlong negative reviews
