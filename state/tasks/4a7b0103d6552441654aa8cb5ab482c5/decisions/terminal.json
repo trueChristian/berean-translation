@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: eerste paragraaf",
+      "severity": "minor",
+      "source_quote": "A family friend was travelling with his motor home in another state.",
+      "suggested_fix": "Vervang “met sy motorhuis” met “met sy kampeerwa”.",
+      "translation_quote": "’n Gesinsvriend was met sy motorhuis in ’n ander deelstaat op reis."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

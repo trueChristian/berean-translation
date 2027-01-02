@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "0e7e9f014f184bcd9e6f60e54aa4965c",
   "campaign": "auto-3e57bb7e515e1e434688ecfcf6104e081821e627aa792b13d2ec3864df442c33",
   "created_at": "2027-01-02T05:21:19+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 24737
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 170,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 62,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16303,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15200,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16473
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[171]: source /article[1]/p[33]/em[2] ('start', 'em', ()); translation /article[1]/p[33] ('end', 'p')",
-      "translation_quote": ""
+      "location": "translation.html: eerste paragraaf",
+      "severity": "minor",
+      "source_quote": "A family friend was travelling with his motor home in another state.",
+      "suggested_fix": "Vervang “met sy motorhuis” met “met sy kampeerwa”.",
+      "translation_quote": "’n Gesinsvriend was met sy motorhuis in ’n ander deelstaat op reis."
     }
   ],
+  "finished_at": "2027-01-02T06:54:19+00:00",
   "id": "4a7b0103d6552441654aa8cb5ab482c5",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "afr",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a1ce6a4cd3cd0db0b39cdaf16e03333dd4355c427efb8de8ef98e2a0521b001c.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 1.003593,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8cefa01c541a4765f68db58d5f7984efc7d082b3da5cfc64c455d92f3ac003c4",
   "translation_model_actual": "gpt-6.1-sol"

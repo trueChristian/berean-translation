@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "0c9371eb-a143-4b90-9a2f-6b8711cadad9",
+    "response_id": "chatcmpl-F1mRIKIkp2L8BOX21GB9g2JEgNl6N",
+    "usage": {
+      "completion_tokens": 216,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 105,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4447,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4666
+    }
+  },
+  "received_at": "2027-01-02T06:54:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: figure > img[alt]",
+        "severity": "minor",
+        "source_quote": "A roadside mailbox bearing the magazine address",
+        "suggested_fix": "alt=\"सड़क किनारे की एक डाकपेटी जिस पर पत्रिका का पता लिखा है\"",
+        "translation_quote": "alt=\"पत्रिका का पता लिखी हुई सड़क किनारे की एक डाकपेटी\""
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

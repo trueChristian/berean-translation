@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: figure > img[alt]",
+      "severity": "minor",
+      "source_quote": "A roadside mailbox bearing the magazine address",
+      "suggested_fix": "alt=\"सड़क किनारे की एक डाकपेटी जिस पर पत्रिका का पता लिखा है\"",
+      "translation_quote": "alt=\"पत्रिका का पता लिखी हुई सड़क किनारे की एक डाकपेटी\""
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
