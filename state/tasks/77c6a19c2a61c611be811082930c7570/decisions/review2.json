@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, sezione «Applicazione per oggi», paragrafo sulle espressioni quotidiane",
+      "severity": "minor",
+      "source_quote": "Such expressions as “by George,” “by Jove,” or even “by golly” are abbreviated oaths",
+      "suggested_fix": "Sostituire «Espressioni inglesi come» con «Espressioni come», poiché gli esempi sono stati resi in italiano.",
+      "translation_quote": "Espressioni inglesi come «per George», «per Giove» o persino «perdinci» sono giuramenti abbreviati"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

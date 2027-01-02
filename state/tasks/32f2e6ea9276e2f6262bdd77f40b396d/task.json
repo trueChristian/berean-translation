@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9982ed3879294acdbf3c4f8d5a31d2c3",
   "campaign": "auto-6948c0c576cdb5153ea77049b3f919984230a51a0c60f98a333427c444d8881f",
   "created_at": "2027-01-02T06:57:08+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 22917
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 536,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 186,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15412,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14309,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15948
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[35]: source /article[1]/p[10]/em[1] ('start', 'em', ()); translation /article[1]/p[10] ('end', 'p')",
-      "translation_quote": ""
+      "location": "讨论词典义项数量的三段：哥林多前书11:15之后、解释“因信”时、解释“借着义”时",
+      "severity": "minor",
+      "source_quote": "“‘for’ has many meanings—27 are listed in my unabridged dictionary”; “‘by’ ... with only 14 different entries for it in my unabridged dictionary instead of 27”; “‘Through’ is another preposition, but with only eight definitions in my dictionary.”",
+      "suggested_fix": "分别明确所查的是英文词：将“‘为’有许多种意思”改为“英文‘for’（为）有许多种意思”；将“和‘为’一样，‘因’也是个非常灵活的词”改为“和英文‘for’一样，英文‘by’（这里译为‘因’）也是个非常灵活的词”；将“‘借着’是另一个介词”改为“英文‘through’（借着）是另一个介词”。保留各处其余文字及HTML结构。",
+      "translation_quote": "“‘为’有许多种意思——我的未删节词典列出了27种”；“和‘为’一样，‘因’也是个非常灵活的词，不过我的未删节词典只列出14种不同义项，而不是27种”；“‘借着’是另一个介词，不过我的词典只列出八种定义”"
     }
   ],
+  "finished_at": "2027-01-02T09:31:51+00:00",
   "id": "32f2e6ea9276e2f6262bdd77f40b396d",
   "issue_id": "366e9292-c1d1-4599-a047-8f440f0b65c0",
   "language": "cmn",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a1ce6a4cd3cd0db0b39cdaf16e03333dd4355c427efb8de8ef98e2a0521b001c.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.99898,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8cefa01c541a4765f68db58d5f7984efc7d082b3da5cfc64c455d92f3ac003c4",
   "translation_model_actual": "gpt-6.1-sol"

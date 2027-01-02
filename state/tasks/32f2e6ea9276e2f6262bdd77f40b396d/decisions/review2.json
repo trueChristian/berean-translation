@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "讨论词典义项数量的三段：哥林多前书11:15之后、解释“因信”时、解释“借着义”时",
+      "severity": "minor",
+      "source_quote": "“‘for’ has many meanings—27 are listed in my unabridged dictionary”; “‘by’ ... with only 14 different entries for it in my unabridged dictionary instead of 27”; “‘Through’ is another preposition, but with only eight definitions in my dictionary.”",
+      "suggested_fix": "分别明确所查的是英文词：将“‘为’有许多种意思”改为“英文‘for’（为）有许多种意思”；将“和‘为’一样，‘因’也是个非常灵活的词”改为“和英文‘for’一样，英文‘by’（这里译为‘因’）也是个非常灵活的词”；将“‘借着’是另一个介词”改为“英文‘through’（借着）是另一个介词”。保留各处其余文字及HTML结构。",
+      "translation_quote": "“‘为’有许多种意思——我的未删节词典列出了27种”；“和‘为’一样，‘因’也是个非常灵活的词，不过我的未删节词典只列出14种不同义项，而不是27种”；“‘借着’是另一个介词，不过我的词典只列出八种定义”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

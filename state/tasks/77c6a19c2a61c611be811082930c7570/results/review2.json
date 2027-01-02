@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "a53221c9-aac0-4424-a18e-3d17cafabf72",
+    "response_id": "chatcmpl-F1pZle5MUstoZZw2iETmHKH9dBCzT",
+    "usage": {
+      "completion_tokens": 230,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 75,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17297,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16194,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17527
+    }
+  },
+  "received_at": "2027-01-02T09:31:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, sezione «Applicazione per oggi», paragrafo sulle espressioni quotidiane",
+        "severity": "minor",
+        "source_quote": "Such expressions as “by George,” “by Jove,” or even “by golly” are abbreviated oaths",
+        "suggested_fix": "Sostituire «Espressioni inglesi come» con «Espressioni come», poiché gli esempi sono stati resi in italiano.",
+        "translation_quote": "Espressioni inglesi come «per George», «per Giove» o persino «perdinci» sono giuramenti abbreviati"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
