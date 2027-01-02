@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، المقطع الشعري «إنهم مبعثرون في أرجاء الأرض»، السطر الرابع",
+      "severity": "minor",
+      "source_quote": "And charm into a beauteous frame.",
+      "suggested_fix": "استبدل «وتؤلّف منهم بسحرك بناءً جميلًا.» بـ«وتؤلّف منهم بفتنتك بناءً جميلًا.» لتبقى الصورة مجازية دون إيحاء بممارسة السحر.",
+      "translation_quote": "وتؤلّف منهم بسحرك بناءً جميلًا."
+    },
+    {
+      "location": "translation.html، المقطع الشعري «اجمع كل نفس تتطلع إليك»، السطر الرابع",
+      "severity": "minor",
+      "source_quote": "And all in all for ever live!",
+      "suggested_fix": "استبدل السطر بـ«واحْيَ إلى الأبد، وأنت الكلُّ في الكلّ!» لتوضيح التركيب والحفاظ على معنى العبارة اللاهوتية.",
+      "translation_quote": "واحْيَ إلى الأبد كلَّ شيء في الجميع!"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

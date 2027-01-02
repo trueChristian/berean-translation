@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11ca7cdf560a4f44843b58fe34fde878",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:39+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 43684
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 140,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 108,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 28091,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 26988,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 28231
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "অনুচ্ছেদ: “সখীয় খ্রিষ্টের কাছে এসে…”; পরের অনুচ্ছেদ: “যোহন বাপ্তাইজক, সখীয়…”",
-      "severity": "major",
-      "source_quote": "“Zacchaeus came to Christ…”; “According to John the Baptist, Zacchaeus…”",
-      "suggested_fix": "দুই জায়গাতেই “সখীয়” বদলে বাইবেলীয় ব্যক্তিনামের প্রচলিত বাংলা রূপ “সখ্কেয়” ব্যবহার করুন।",
-      "translation_quote": "“সখীয় খ্রিষ্টের কাছে এসে…”; “যোহন বাপ্তাইজক, সখীয় এবং…”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T04:36:00+00:00",
   "id": "f55471012c95816d61b9ac04408ed038",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "ben",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/16e9ec026a3f8ee93067448d8dae005a3c2da253ca1e93ba1a8e3f97d617f7fc.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 1.168442,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "04b8d0bd0c661c7c1e08511390c13857b08a26a0c950e7f8a20a1402f175f118",
   "translation_model_actual": "gpt-6.1-sol"

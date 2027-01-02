@@ -1,0 +1,32 @@
+{
+  "received_at": "2027-01-02T04:36:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: הפסקה על בידור חזותי, המשפט המגדיר את המילה “Amuse”\",\"severity\":\"minor\",\"source_quote\":\"“Amuse” means “not to think.”\",\"suggested_fix\":\"<em>״המילה האנגלית amuse פירושה ‘לא לחשוב’.״</em>\",\"translation_quote\":\"<em>״לשעשע״ פירושו ״לא לחשוב״.</em>\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 429,
+    "content_evidence_truncated": false,
+    "content_sha256": "89464c3087439140421ef80423743934651117371e92431c2d18e5731c262887",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 318,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 192,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8632,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8629,
+        "cached_tokens": 0
+      },
+      "total_tokens": 8950
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

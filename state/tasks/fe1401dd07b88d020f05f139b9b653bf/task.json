@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11ca7cdf560a4f44843b58fe34fde878",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:42+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 12953
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 318,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 192,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8632,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8629,
+          "cached_tokens": 0
+        },
+        "total_tokens": 8950
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning “Patrick Waldner shared”; lecture title",
-      "severity": "major",
-      "source_quote": "The Transforming Power of The Living Word",
-      "suggested_fix": "Replace ״הדבר החי״ with ״דבר אלוהים החי״ in the title: ״ועל הכוח המחולל שינוי של דבר אלוהים החי״.",
-      "translation_quote": "ועל הכוח המחולל שינוי של הדבר החי"
+      "location": "html: הפסקה על בידור חזותי, המשפט המגדיר את המילה “Amuse”",
+      "severity": "minor",
+      "source_quote": "“Amuse” means “not to think.”",
+      "suggested_fix": "<em>״המילה האנגלית amuse פירושה ‘לא לחשוב’.״</em>",
+      "translation_quote": "<em>״לשעשע״ פירושו ״לא לחשוב״.</em>"
     }
   ],
+  "finished_at": "2027-01-02T04:36:00+00:00",
   "id": "fe1401dd07b88d020f05f139b9b653bf",
   "issue_id": "e782e138-2ae7-4159-adcb-8df536c52447",
   "language": "heb",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/def553e09d6550f9956d488ea60b2c2f979cde290e40eba94ee730be6c1b8dc4.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.589034,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "e22db095bb2ac3f790fe96b6354d8ce4fe9daf4998bdc7ca6f82521927cdab4d",
   "translation_model_actual": "gpt-6.1-sol"

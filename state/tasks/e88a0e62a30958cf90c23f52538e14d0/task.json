@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11ca7cdf560a4f44843b58fe34fde878",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:36+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 3607
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 57,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 25,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2640,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1537,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2697
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Verse 3, lines 2 and 5",
-      "severity": "major",
-      "source_quote": "“Singlehood is not a curse” and “Whether called to joyful singlehood”",
-      "suggested_fix": "Use “незамужняя жизнь” or another wording that means being unmarried, not “безбрачие” (celibacy), in both lines. For example: “Незамужняя жизнь — не проклятие…” and “Призваны ли мы к радостной незамужней жизни…”",
-      "translation_quote": "“Безбрачие — не проклятие…” and “Призваны ли мы к радостному безбрачию…”"
-    },
-    {
-      "location": "Verse 2, line 1",
-      "severity": "minor",
-      "source_quote": "“Free to travel”",
-      "suggested_fix": "Render the freedom to travel explicitly, for example “Свободна путешествовать”.",
-      "translation_quote": "“Свободна в пути”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T04:36:00+00:00",
   "id": "e88a0e62a30958cf90c23f52538e14d0",
   "issue_id": "e0397047-e2ff-4ec0-bacc-8c286b979f15",
   "language": "rus",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/11213009bc4ea86629971a1345fd0d826852a196831daf345ed0f7d3a988456d.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.543433,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "4e534a5d95c99d366da809d7ca5a5220ab345582fecbbdd22a04448b61bb96df",
   "translation_model_actual": "gpt-6.1-sol"

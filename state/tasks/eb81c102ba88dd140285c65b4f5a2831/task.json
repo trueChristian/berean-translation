@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11ca7cdf560a4f44843b58fe34fde878",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:41+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 7942
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 154,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 122,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5423,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4320,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5577
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 14, sentence 1",
-      "severity": "major",
-      "source_quote": "“a Christ within us, an inward Savior raising a birth of His own nature, life, and Spirit within us is rejected as gross enthusiasm.”",
-      "suggested_fix": "“Kristo aliye ndani yetu, Mwokozi wa ndani anayezalisha ndani yetu asili, uzima na Roho wake mwenyewe, hukataliwa kuwa ni ushabiki wa kidini uliopitiliza.”",
-      "translation_quote": "“Kristo aliye ndani yetu, Mwokozi wa ndani anayefanya kuzaliwa kwa asili, uzima na Roho wake mwenyewe ndani yetu, anakatalia mbali kuwa ni ushabiki wa kidini uliopitiliza.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T04:36:00+00:00",
   "id": "eb81c102ba88dd140285c65b4f5a2831",
   "issue_id": "e4a7fc78-9aac-5bb1-9566-12c2a6c03eff",
   "language": "swa",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/bfbeae5fd39af481761767e48b0a50f9db0a492dff486aeaa0383d376f449970.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.562155,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "850926ba17e8070275b1a775fc07905107f9a396f0c46d539a047ce2950a25d5",
   "translation_model_actual": "gpt-6.1-sol"

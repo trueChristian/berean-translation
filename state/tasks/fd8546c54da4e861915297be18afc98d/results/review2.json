@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "4a40682b-453e-4090-9853-6002e12f0773",
+    "response_id": "chatcmpl-F1koSFQnhM1u3cJVip3CM7mE1uVTu",
+    "usage": {
+      "completion_tokens": 493,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 244,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4857,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3754,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5350
+    }
+  },
+  "received_at": "2027-01-02T04:36:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، المقطع الشعري «إنهم مبعثرون في أرجاء الأرض»، السطر الرابع",
+        "severity": "minor",
+        "source_quote": "And charm into a beauteous frame.",
+        "suggested_fix": "استبدل «وتؤلّف منهم بسحرك بناءً جميلًا.» بـ«وتؤلّف منهم بفتنتك بناءً جميلًا.» لتبقى الصورة مجازية دون إيحاء بممارسة السحر.",
+        "translation_quote": "وتؤلّف منهم بسحرك بناءً جميلًا."
+      },
+      {
+        "location": "translation.html، المقطع الشعري «اجمع كل نفس تتطلع إليك»، السطر الرابع",
+        "severity": "minor",
+        "source_quote": "And all in all for ever live!",
+        "suggested_fix": "استبدل السطر بـ«واحْيَ إلى الأبد، وأنت الكلُّ في الكلّ!» لتوضيح التركيب والحفاظ على معنى العبارة اللاهوتية.",
+        "translation_quote": "واحْيَ إلى الأبد كلَّ شيء في الجميع!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

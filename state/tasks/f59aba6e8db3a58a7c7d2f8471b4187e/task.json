@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "11ca7cdf560a4f44843b58fe34fde878",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:42+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 11851
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 91,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 59,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8130,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7027,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8221
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "“一位二战将军曾对军中人员说”引语",
-      "severity": "major",
-      "source_quote": "“the sure knowledge that in war there is no substitute for victory”",
-      "suggested_fix": "将“深知战争中没有胜利可以替代”改为“深知在战争中，胜利无可替代”。",
-      "translation_quote": "“深知战争中没有胜利可以替代”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T04:36:00+00:00",
   "id": "f59aba6e8db3a58a7c7d2f8471b4187e",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "cmn",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/c450e3fe6f9e81d14ba562819e46598cb18bee1227e19c0c578efafce00dd7e9.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.581987,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f81f47f74cfa359a15c2b643e092de0ce0864e6e3957b880fe7c375645585789",
   "translation_model_actual": "gpt-6.1-sol"

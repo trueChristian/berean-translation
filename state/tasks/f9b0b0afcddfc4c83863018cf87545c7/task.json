@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": "aa823019d4d9013d5306439c8fecbcf58a0932eafe7e58763837e8b678832b00",
   "base_metadata_sha256": "d0d91859839b006c46db7d379682c9fb70f4401ffd84c75441fec7c9e46f15d5",
-  "batch": "11ca7cdf560a4f44843b58fe34fde878",
   "campaign": "auto-7ed1f1a8a7c3a80261f96cbad4653711bad7d2a533990c0b4ad700ce3a5c97e5",
   "created_at": "2026-12-10T08:28:35+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 10016
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 85,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 53,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6839,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5736,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6924
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, kutipan di bawah judul “Membandingkan Diri”",
-      "severity": "major",
-      "source_quote": "but they measuring themselves by themselves, and comparing themselves among themselves",
-      "suggested_fix": "Ganti bagian tersebut menjadi: “tetapi mereka mengukur diri dengan diri sendiri dan membandingkan diri di antara mereka sendiri”",
-      "translation_quote": "tetapi ketika mereka mengukur diri dengan diri sendiri dan membandingkan diri dengan diri sendiri"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2027-01-02T04:36:00+00:00",
   "id": "f9b0b0afcddfc4c83863018cf87545c7",
   "issue_id": "da792693-72ef-5710-88dc-6b10ec428ba6",
   "language": "ind",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/b2f19481a48521c4d0322aae6704a95f20e957ce5577b440de831e16df290fcb.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.572297,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9b139dcc19047f916d902b0877182776363814fcc8a0e6d49a2d647192f4495e",
   "translation_model_actual": "gpt-6.1-sol"

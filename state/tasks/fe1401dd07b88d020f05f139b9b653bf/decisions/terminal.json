@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: הפסקה על בידור חזותי, המשפט המגדיר את המילה “Amuse”",
+      "severity": "minor",
+      "source_quote": "“Amuse” means “not to think.”",
+      "suggested_fix": "<em>״המילה האנגלית amuse פירושה ‘לא לחשוב’.״</em>",
+      "translation_quote": "<em>״לשעשע״ פירושו ״לא לחשוב״.</em>"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
